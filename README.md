@@ -1,3 +1,66 @@
+# Catálogo Interativo Mobile
+
+Este projeto é um aplicativo mobile desenvolvido utilizando React Native com Expo. O objetivo da aplicação é apresentar um catálogo de produtos organizado por categorias e permitir que o usuário visualize detalhes de cada produto.
+
+## Funcionalidades
+
+* Tela de login com validação de usuário, e-mail e senha
+* Navegação por abas com categorias de produtos
+* Consumo de API externa para carregar produtos
+* Listagem de produtos com imagem, descrição e preço
+* Tela de detalhes do produto
+* Logout para retornar à tela de login
+
+## Tecnologias utilizadas
+
+* React Native
+* Expo
+* Axios
+* React Navigation
+
+## API utilizada
+
+O aplicativo consome dados da API pública DummyJSON.
+
+https://dummyjson.com
+
+Exemplos de endpoints utilizados:
+
+* https://dummyjson.com/products/category/mens-shirts
+* https://dummyjson.com/products/category/womens-dresses
+
+## Estrutura do projeto
+
+src/
+
+* components
+* context
+* navigation
+* screens
+* services
+* styles
+
+## Como executar o projeto
+
+Instalar dependências:
+
+npm install
+
+Executar o projeto:
+
+npx expo start
+
+Depois escaneie o QR Code utilizando o aplicativo Expo Go no celular.
+
+## Autor
+
+Projeto desenvolvido como atividade acadêmica para estudo de desenvolvimento mobile utilizando React Native.
+
+
+
+
+
+
 <<<<<<< HEAD
 # Welcome to your Expo app 👋
 
